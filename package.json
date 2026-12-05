@@ -1,0 +1,16 @@
+{
+  "name": "sai-rishith-3d-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive 3D Developer Portfolio for Pallerla Sai Rishith",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "preview": "node server.mjs --dist",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "three": "^0.174.0"
+  }
+}

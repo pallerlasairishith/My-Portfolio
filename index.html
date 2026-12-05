@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="en" class="dark" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pallerla Sai Rishith — Software / Frontend Developer | 3D Portfolio</title>
+    <meta
+      name="description"
+      content="Holographic 3D Space portfolio of Pallerla Sai Rishith — Software / Frontend Developer from Jagtial, 505327. Skilled in Python, HTML, CSS, JavaScript, Node.js, Express.js, SQL, and Aptitude."
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('psr-portfolio-theme');
+          var theme = saved === 'light' ? 'light' : 'dark';
+          var root = document.documentElement;
+          root.setAttribute('data-theme', theme);
+          if (theme === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="./src/styles/main.css" />
+  </head>
+  <body>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+    <div class="ambient-glows" aria-hidden="true"></div>
+
+    <!-- FIXED TRANSLUCENT HEADER -->
+    <header class="site-header" id="top">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" aria-label="Pallerla Sai Rishith Home">
+          <span class="brand-badge" aria-hidden="true">&lt;/&gt;</span>
+          <span class="brand-name">Pallerla Sai Rishith</span>
+        </a>
+
+        <nav class="nav-pill" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link active" data-section="home">Home</a>
+          <a href="#about" class="nav-link" data-section="about">About</a>
+          <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+          <a href="#architecture" class="nav-link" data-section="architecture">Capabilities</a>
+          <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            id="theme-toggle"
+            class="theme-toggle-btn"
+            aria-label="Switch theme"
+            aria-pressed="false"
+            title="Toggle Light / Dark theme"
+          >
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+              </svg>
+            </span>
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+            </span>
+          </button>
+
+          <a href="#contact" class="btn-header-cta animate-sheen">
+            <span>GET IN TOUCH</span>
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#architecture">Capabilities</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- CENTERED HOLOGRAPHIC HERO -->
+      <section class="hero-section" id="home">
+        <div class="container hero-centered">
+          <!-- Orbital Avatar Emblem -->
+          <div class="avatar-orbit-wrap reveal">
+            <div class="orbit-ring orbit-ring-outer" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring-inner" aria-hidden="true"></div>
+            <div class="avatar-core animate-float-3d">
+              <span class="avatar-monogram">PSR</span>
+              <span class="avatar-sub">3D DEV</span>
+            </div>
+            <span class="avatar-status-dot" title="Available for opportunities"></span>
+          </div>
+
+          <!-- Pulsing Availability Pill -->
+          <div class="availability-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>AVAILABLE FOR OPPORTUNITIES</span>
+          </div>
+
+          <!-- Hero Heading -->
+          <h1 class="hero-title reveal">
+            Hi, I'm <span class="text-gradient-cyan">Pallerla Sai Rishith</span>
+          </h1>
+
+          <!-- Terminal Role Pill -->
+          <div class="role-pill reveal">
+            <span class="role-prompt" aria-hidden="true">&gt;_</span>
+            <span>Software / Frontend Developer</span>
+          </div>
+
+          <p class="hero-bio reveal">
+            Building responsive, holographic web interfaces and dependable backend software —
+            combining frontend craft with Python, Node.js, Express.js, SQL, and strong
+            analytical aptitude.
+          </p>
+
+          <!-- Email & Location Pills -->
+          <div class="hero-meta-pills reveal">
+            <a href="mailto:pallerlasairishith12@gmail.com" class="info-pill">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-10 6L2 7" />
+              </svg>
+              <span>pallerlasairishith12@gmail.com</span>
+            </a>
+            <a href="#contact" class="info-pill">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Jagtial, 505327 &#8599;</span>
+            </a>
+          </div>
+
+          <!-- Dual CTAs -->
+          <div class="hero-cta-row reveal">
+            <a href="#architecture" class="btn-gradient-primary animate-sheen">
+              <span>Explore Capabilities</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn-outline-glow">
+              <span>Hire Me</span>
+            </a>
+          </div>
+
+          <!-- 5 Rounded-Square Social / Direct Action Buttons -->
+          <div class="hero-social-squares reveal" aria-label="Quick contact links">
+            <a
+              href="https://github.com/pallerlasairishith"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-square"
+              title="GitHub"
+              aria-label="GitHub Profile"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.05c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.02 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.6-2.81 5.62-5.49 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/sai-rishith-pallrela-2b529a372"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-square"
+              title="LinkedIn"
+              aria-label="LinkedIn Profile"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+              </svg>
+            </a>
+            <a
+              href="mailto:pallerlasairishith12@gmail.com"
+              class="social-square"
+              title="Email"
+              aria-label="Send Email"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-10 6L2 7" />
+              </svg>
+            </a>
+            <a
+              href="tel:+917993901895"
+              class="social-square"
+              title="Call 7993901895"
+              aria-label="Call 7993901895"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </a>
+            <a
+              href="https://wa.me/917993901895?text=Hi%20Pallerla%20Sai%20Rishith%2C%20I%20visited%20your%203D%20portfolio%20and%20would%20like%20to%20connect."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-square social-square-whatsapp"
+              title="WhatsApp 7993901895"
+              aria-label="Chat on WhatsApp"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.41 1.31-1.95 1.39-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.67-.15.27.1 1.74.82 2.04.97.3.15.49.22.57.35.07.12.07.72-.17 1.4Z" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Core Tech & Competencies 2x2 Grid -->
+          <div class="hero-competencies-block reveal">
+            <span class="mini-section-label">CORE TECH &amp; COMPETENCIES</span>
+            <div class="hero-competencies-grid" id="hero-competencies-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION (12-COL ASYMMETRIC HOLOGRAPHIC PROFILE) -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header-centered reveal">
+            <span class="eyebrow-pill">HOLOGRAPHIC PROFILE</span>
+            <h2 class="section-heading">
+              About <span class="text-gradient-cyan">Me</span>
+            </h2>
+            <span class="heading-underline" aria-hidden="true"></span>
+          </div>
+
+          <div class="about-split-grid">
+            <!-- Left 7-column card -->
+            <article class="glass-panel-glow about-main-card tilt-card reveal">
+              <div class="about-card-top">
+                <div>
+                  <h3>Software &amp; Frontend Developer</h3>
+                  <span class="about-location-tag">Jagtial, 505327</span>
+                </div>
+                <span class="status-badge-emerald">
+                  <span class="status-dot-sm" aria-hidden="true"></span>
+                  Available
+                </span>
+              </div>
+
+              <p>
+                I am <strong>Pallerla Sai Rishith</strong>, a Software / Frontend Developer
+                dedicated to building clean, interactive web experiences and dependable
+                full-stack applications.
+              </p>
+              <p>
+                I combine modern frontend engineering (<strong>HTML</strong>, <strong>CSS</strong>,
+                <strong>JavaScript</strong>) with server-side technologies (<strong>Node.js</strong>,
+                <strong>Express.js</strong>, <strong>Python</strong>), relational databases
+                (<strong>SQL</strong>), and strong quantitative reasoning (<strong>Aptitude</strong>).
+              </p>
+
+              <div class="about-sub-grid">
+                <div class="sub-glass-card">
+                  <span class="sub-card-kicker">Frontend Craft</span>
+                  <strong>HTML &bull; CSS &bull; JS</strong>
+                  <p>Responsive UI &amp; 3D WebGL depth</p>
+                </div>
+                <div class="sub-glass-card">
+                  <span class="sub-card-kicker">Backend Stack</span>
+                  <strong>Node.js &bull; Express.js</strong>
+                  <p>Structured REST APIs &amp; routing</p>
+                </div>
+                <div class="sub-glass-card">
+                  <span class="sub-card-kicker">Data &amp; Scripting</span>
+                  <strong>Python &bull; SQL</strong>
+                  <p>Queries, schemas &amp; automation</p>
+                </div>
+                <div class="sub-glass-card">
+                  <span class="sub-card-kicker">Problem Solving</span>
+                  <strong>Aptitude &amp; Logic</strong>
+                  <p>Analytical breakdown &amp; clarity</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Right 5-column holographic code card + highlight cards -->
+            <div class="about-right-col">
+              <div class="glass-panel-glow code-editor-card tilt-card reveal">
+                <div class="code-editor-bar">
+                  <div class="window-dots" aria-hidden="true">
+                    <span class="dot-red"></span>
+                    <span class="dot-amber"></span>
+                    <span class="dot-green"></span>
+                  </div>
+                  <span class="code-filename">sai_rishith_profile.py</span>
+                </div>
+                <pre class="code-body"><code><span class="tk-kw">class</span> <span class="tk-cls">DeveloperProfile</span>:
+    <span class="tk-fn">name</span> = <span class="tk-str">"Pallerla Sai Rishith"</span>
+    <span class="tk-fn">role</span> = <span class="tk-str">"Software / Frontend Developer"</span>
+    <span class="tk-fn">location</span> = <span class="tk-str">"Jagtial, 505327"</span>
+    <span class="tk-fn">email</span> = <span class="tk-str">"pallerlasairishith12@gmail.com"</span>
+    <span class="tk-fn">skills</span> = [
+        <span class="tk-str">"Python"</span>, <span class="tk-str">"HTML"</span>, <span class="tk-str">"CSS"</span>,
+        <span class="tk-str">"JavaScript"</span>, <span class="tk-str">"Node.js"</span>, <span class="tk-str">"Express.js"</span>,
+        <span class="tk-str">"SQL"</span>, <span class="tk-str">"Aptitude"</span>
+    ]</code></pre>
+              </div>
+
+              <div class="about-highlight-stack">
+                <div class="glass-panel highlight-row-card tilt-card reveal">
+                  <div class="highlight-icon-box accent-sky">PY</div>
+                  <div class="highlight-copy">
+                    <strong>Python &amp; Problem Solving</strong>
+                    <span>Clean scripts &amp; algorithmic thinking</span>
+                  </div>
+                  <span class="highlight-pill text-gradient-cyan">Core</span>
+                </div>
+                <div class="glass-panel highlight-row-card tilt-card reveal">
+                  <div class="highlight-icon-box accent-indigo">SQL</div>
+                  <div class="highlight-copy">
+                    <strong>SQL &amp; Express.js</strong>
+                    <span>Relational schemas &amp; API endpoints</span>
+                  </div>
+                  <span class="highlight-pill text-gradient-cyan">Backend</span>
+                </div>
+                <div class="glass-panel highlight-row-card tilt-card reveal">
+                  <div class="highlight-icon-box accent-emerald">UI</div>
+                  <div class="highlight-copy">
+                    <strong>Web Development &amp; Aptitude</strong>
+                    <span>HTML, CSS, JS &amp; logical precision</span>
+                  </div>
+                  <span class="highlight-pill text-gradient-emerald">100%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS & TECHNOLOGIES MATRIX -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-header-centered reveal">
+            <span class="eyebrow-pill">INTERACTIVE MATRIX</span>
+            <h2 class="section-heading">
+              Skills &amp; <span class="text-gradient-cyan">Technologies</span>
+            </h2>
+            <span class="heading-underline" aria-hidden="true"></span>
+            <p class="section-subtitle">
+              Hover or select any skill card to highlight its orbiting 3D satellite node in the background space.
+            </p>
+          </div>
+
+          <div class="skills-toolbar reveal">
+            <div class="filter-tabs" role="tablist" aria-label="Filter skills by category">
+              <button type="button" class="filter-tab active" data-filter="all">All Skills (8)</button>
+              <button type="button" class="filter-tab" data-filter="frontend">Frontend</button>
+              <button type="button" class="filter-tab" data-filter="backend">Backend &amp; Python</button>
+              <button type="button" class="filter-tab" data-filter="data">SQL &amp; Aptitude</button>
+            </div>
+            <div class="node-readout-pill glass-panel" id="active-node-readout">
+              <span class="readout-dot" id="readout-dot"></span>
+              <span id="readout-text">Orbiting all 8 3D skill satellites</span>
+            </div>
+          </div>
+
+          <div class="skills-matrix-grid" id="skills-grid"></div>
+        </div>
+      </section>
+
+      <!-- ARCHITECTURE & CAPABILITIES SHOWCASE -->
+      <section class="section" id="architecture">
+        <div class="container">
+          <div class="section-header-centered reveal">
+            <span class="eyebrow-pill">INTERACTIVE 3D PORTFOLIO</span>
+            <h2 class="section-heading">
+              Stack <span class="text-gradient-cyan">Capabilities</span>
+            </h2>
+            <span class="heading-underline" aria-hidden="true"></span>
+            <p class="section-subtitle">
+              How my core technologies work together from browser 3D interfaces to server APIs and relational databases.
+            </p>
+          </div>
+
+          <div class="showcase-grid" id="pillars-grid"></div>
+        </div>
+      </section>
+
+      <!-- GET IN TOUCH / COMMUNICATION HUB -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="section-header-centered reveal">
+            <span class="eyebrow-pill">COMMUNICATION HUB</span>
+            <h2 class="section-heading">
+              Get In <span class="text-gradient-cyan">Touch</span>
+            </h2>
+            <span class="heading-underline" aria-hidden="true"></span>
+            <p class="section-subtitle">
+              Separate direct channels for Phone Calls and WhatsApp messaging on 7993901895, plus Email and Social links.
+            </p>
+          </div>
+
+          <!-- DEDICATED CALL SECTION & DEDICATED WHATSAPP SECTION -->
+          <div class="comm-split-grid">
+            <!-- Section 1: Making Calls -->
+            <article class="glass-panel-glow channel-card tilt-card reveal" aria-labelledby="call-card-title">
+              <div class="channel-card-glow glow-sky" aria-hidden="true"></div>
+              <div class="channel-head">
+                <div class="channel-icon-box accent-sky" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="channel-kicker">VOICE CALL SECTION</span>
+                  <h3 id="call-card-title">Make a Phone Call</h3>
+                </div>
+                <span class="status-badge-sky">Direct Line</span>
+              </div>
+              <p class="channel-desc">
+                Call directly for developer roles, technical interviews, or project discussions.
+              </p>
+              <div class="channel-value-box">
+                <strong>+91 7993901895</strong>
+                <span>tel:+917993901895</span>
+              </div>
+              <div class="channel-actions">
+                <a href="tel:+917993901895" class="btn-gradient-primary animate-sheen full-flex">
+                  <span>Call 7993901895</span>
+                </a>
+                <button type="button" class="btn-square-action copy-btn" data-copy="7993901895" title="Copy phone number">
+                  Copy
+                </button>
+              </div>
+            </article>
+
+            <!-- Section 2: WhatsApp Messaging -->
+            <article class="glass-panel-glow channel-card tilt-card reveal" aria-labelledby="wa-card-title">
+              <div class="channel-card-glow glow-emerald" aria-hidden="true"></div>
+              <div class="channel-head">
+                <div class="channel-icon-box accent-emerald" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.07c-.24.68-1.41 1.31-1.95 1.39-.51.07-1.15.1-1.85-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.83 2.04.9 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.67-.15.27.1 1.74.82 2.04.97.3.15.49.22.57.35.07.12.07.72-.17 1.4Z" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="channel-kicker kicker-emerald">WHATSAPP SECTION</span>
+                  <h3 id="wa-card-title">Chat on WhatsApp</h3>
+                </div>
+                <span class="status-badge-emerald">
+                  <span class="status-dot-sm" aria-hidden="true"></span>
+                  Online
+                </span>
+              </div>
+              <p class="channel-desc">
+                Start an instant WhatsApp conversation on <strong>7993901895</strong> with one click.
+              </p>
+              <div class="channel-value-box">
+                <strong>wa.me/917993901895</strong>
+                <span>WhatsApp: 7993901895</span>
+              </div>
+              <div class="channel-actions">
+                <a
+                  href="https://wa.me/917993901895?text=Hi%20Pallerla%20Sai%20Rishith%2C%20I%20visited%20your%203D%20portfolio%20and%20would%20like%20to%20connect."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-whatsapp-gradient full-flex"
+                >
+                  <span>Message on WhatsApp &#8599;</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 2-COLUMN DIRECT CONTACT & MESSAGE COMPOSER -->
+          <div class="contact-hub-grid">
+            <div class="glass-panel-glow direct-contact-panel reveal">
+              <h3>Direct Contact</h3>
+              <p class="panel-sub">Reach out via email, location details, or developer profiles.</p>
+
+              <div class="direct-channel-list">
+                <div class="sub-glass-row">
+                  <div class="row-icon accent-sky">@</div>
+                  <div class="row-text">
+                    <span class="row-label">Email</span>
+                    <a href="mailto:pallerlasairishith12@gmail.com">pallerlasairishith12@gmail.com</a>
+                  </div>
+                  <button type="button" class="btn-square-action copy-btn" data-copy="pallerlasairishith12@gmail.com">
+                    Copy
+                  </button>
+                </div>
+
+                <div class="sub-glass-row">
+                  <div class="row-icon accent-indigo">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </div>
+                  <div class="row-text">
+                    <span class="row-label">Location</span>
+                    <span>Jagtial, 505327</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="social-buttons-row">
+                <a
+                  href="https://www.linkedin.com/in/sai-rishith-pallrela-2b529a372"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-outline-glow flex-1"
+                >
+                  <span>LinkedIn &#8599;</span>
+                </a>
+                <a
+                  href="https://github.com/pallerlasairishith"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-outline-glow flex-1"
+                >
+                  <span>GitHub &#8599;</span>
+                </a>
+              </div>
+            </div>
+
+            <form class="glass-panel-glow composer-panel reveal" id="message-composer">
+              <h3>Send a Message</h3>
+              <p class="panel-sub">Write once and send directly via Email or WhatsApp.</p>
+
+              <div class="field-group">
+                <label for="sender-name">Your Name</label>
+                <input id="sender-name" name="name" type="text" placeholder="Enter your name" required />
+              </div>
+
+              <div class="field-group">
+                <label for="sender-subject">Subject</label>
+                <input id="sender-subject" name="subject" type="text" placeholder="Role / Project inquiry" required />
+              </div>
+
+              <div class="field-group">
+                <label for="sender-message">Message</label>
+                <textarea id="sender-message" name="message" rows="3" placeholder="Write your message for Pallerla Sai Rishith..." required></textarea>
+              </div>
+
+              <div class="composer-actions">
+                <button type="submit" class="btn-gradient-primary animate-sheen flex-1">
+                  <span>Send via Email</span>
+                </button>
+                <button type="button" class="btn-whatsapp-gradient flex-1" id="send-whatsapp-msg">
+                  <span>Send via WhatsApp</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 3-COLUMN FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top-grid">
+          <div class="footer-brand-col">
+            <a href="#home" class="brand">
+              <span class="brand-badge" aria-hidden="true">&lt;/&gt;</span>
+              <span class="brand-name">Pallerla Sai Rishith</span>
+            </a>
+            <p>
+              Software / Frontend Developer crafting interactive 3D web experiences and
+              dependable software from Jagtial, 505327.
+            </p>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4>Quick Navigation</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Me</a></li>
+              <li><a href="#skills">Skills &amp; Technologies</a></li>
+              <li><a href="#architecture">Stack Capabilities</a></li>
+              <li><a href="#contact">Get In Touch</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact-col">
+            <h4>Direct Contact</h4>
+            <ul>
+              <li><a href="mailto:pallerlasairishith12@gmail.com">pallerlasairishith12@gmail.com</a></li>
+              <li><a href="tel:+917993901895">Call: 7993901895</a></li>
+              <li>
+                <a href="https://wa.me/917993901895" target="_blank" rel="noopener noreferrer">
+                  WhatsApp: 7993901895
+                </a>
+              </li>
+              <li><span>Jagtial, 505327</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+          <span>&copy; 2026 Pallerla Sai Rishith. Built with 3D WebGL &amp; modern Web UI.</span>
+          <div class="footer-bottom-actions">
+            <a
+              href="https://www.linkedin.com/in/sai-rishith-pallrela-2b529a372"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-square-sm"
+              aria-label="LinkedIn"
+            >
+              in
+            </a>
+            <a
+              href="https://github.com/pallerlasairishith"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-square-sm"
+              aria-label="GitHub"
+            >
+              GH
+            </a>
+            <a href="#top" class="btn-top-pill">&uarr; Top</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
