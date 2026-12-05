@@ -454,33 +454,26 @@ html:not(.dark) .theme-icon-moon {
 }
 
 .avatar-core {
-  width: 118px;
-  height: 118px;
+  width: 126px;
+  height: 126px;
   border-radius: 50%;
+  overflow: hidden;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
   background: radial-gradient(circle at 30% 25%, #1e293b, #030712);
-  border: 2px solid rgba(56, 189, 248, 0.65);
-  box-shadow: 0 0 38px rgba(56, 189, 248, 0.35);
-  color: #f8fafc;
+  border: 2.5px solid rgba(56, 189, 248, 0.72);
+  box-shadow: 0 0 38px rgba(56, 189, 248, 0.38);
 }
 
-.avatar-monogram {
-  font-size: 1.9rem;
-  font-weight: 900;
-  letter-spacing: 0.06em;
-  line-height: 1;
-}
-
-.avatar-sub {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  color: #7dd3fc;
-  margin-top: 0.32rem;
+.avatar-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  transform: scale(1.9) translate(-11%, 20%);
+  transform-origin: 50% 50%;
 }
 
 .avatar-status-dot {
